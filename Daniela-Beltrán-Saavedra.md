@@ -1,1 +1,1 @@
-![DanielaBeltranSaavedra](https://github.com/DanielaBeltranSaavedra.png)Estudiante de octavo semestre de Ingeniería de sistemas, de la Pontificia Universidad Javeriana de Bogotá, Colombia. Quiero ser la mas duva // editar
+![DanielaBeltranSaavedra]()Estudiante de octavo semestre de Ingeniería de sistemas, de la Pontificia Universidad Javeriana de Bogotá, Colombia. Quiero ser la mas duva // editar
