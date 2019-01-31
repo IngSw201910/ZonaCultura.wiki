@@ -64,7 +64,7 @@ Estudiante de Ing de Sistemas de 8 Semestre
 
 **JONATHAN MOLINA**
 
-Estudiantes de Ingenieria de Sistemas de la Pontificia Universidad Javeriana.
+Estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
 
 **Rol:** Pendiente
 
