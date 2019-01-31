@@ -53,7 +53,7 @@ Estudiante de ingeniería de sistemas, de 21 años, actualmente cursando octavo 
 
 **CAMILO CALDERÓN**
 
-![CamiloCalderonRocha](https://github.com/camilocallderon)
+![CamiloCalderonRocha](https://github.com/camilocallderon.png)
 
 Estudiante de Ing de Sistemas de 8 Semestre
 
@@ -62,7 +62,7 @@ Estudiante de Ing de Sistemas de 8 Semestre
 
 **Responsabilidades :** Pendiente
 
-JONATHAN MOLINA
+**JONATHAN MOLINA**
 
 Estudiantes de Ingenieria de Sistemas de la Pontificia Universidad Javeriana.
 
