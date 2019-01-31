@@ -1,1 +1,1 @@
-Estudiante de octavo semestre de Ingeniería de sistemas, de la Pontificia Universidad Javeriana de Bogotá, Colombia. Quiero ser la mas duva // editar
+![](https://www.google.com/search?q=fotos&rlz=1C1SQJL_esCO784CO784&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiqu9_5-5bgAhVSZN8KHR6vC5cQ_AUIDigB&biw=1366&bih=608#imgrc=UQBtut6v6s0J2M:)Estudiante de octavo semestre de Ingeniería de sistemas, de la Pontificia Universidad Javeriana de Bogotá, Colombia. Quiero ser la mas duva // editar
