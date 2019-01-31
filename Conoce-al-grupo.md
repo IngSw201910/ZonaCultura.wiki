@@ -53,6 +53,10 @@ Estudiante de ingeniería de sistemas, de 21 años, actualmente cursando octavo 
 
 **CAMILO CALDERÓN**
 
+![Camilo Calderón Rocha](https://github.com/camilocallderon)
+
+Estudiante de Ing de Sistemas de 8 Semestre
+
 
 **Rol:** Pendiente
 
