@@ -9,5 +9,5 @@ Estudiante de ingeniería de sistemas, de 21 años, actualmente cursando octavo 
 
 ### Foto
 
-![FelipeAndrGut](https://github.com/FelipeAndrGut.jpeg)
+![FelipeAndrGut](https://github.com/FelipeAndrGut.png)
 
