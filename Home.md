@@ -1,1 +1,1 @@
-Welcome to the ZonaCultura wiki!
+¡Bienvenido al wiki de ZonaCultura!
