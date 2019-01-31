@@ -1,1 +1,1 @@
-![My Unicorn](https://github.com/unicorn.png)Estudiante de octavo semestre de Ingeniería de sistemas, de la Pontificia Universidad Javeriana de Bogotá, Colombia. Quiero ser la mas duva // editar
+![My Foto](/github.com/DanielaBeltranSaavedra.png)Estudiante de octavo semestre de Ingeniería de sistemas, de la Pontificia Universidad Javeriana de Bogotá, Colombia. Quiero ser la mas duva // editar
