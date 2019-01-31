@@ -1,0 +1,1 @@
+El grupo a cargo de este proyecto, JaveCultura, esta conformado por estudiantes de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. En este wiki, encontrará entradas para cada uno de los miembros.
