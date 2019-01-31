@@ -5,4 +5,4 @@ considero una persona  creativa y alturista con aspiraciones a contribuir al des
 
 **Rol**:Pendiente
  
-**Responsabilidades**: Hacer todo bien y en el tiempo ;)
+**Responsabilidades**:
