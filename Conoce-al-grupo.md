@@ -34,8 +34,7 @@ Estudiante de ingeniería de sistemas, de 21 años, actualmente cursando octavo 
 
    Correo electrónico: felipe_gutierrez@javeriana.edu.co 
 
-Estudiante de séptimo semestre de Ingeniería de Sistemas.
+### Foto
 
-Rol:
+![FelipeAndrGut](https://github.com/FelipeAndrGut.png)
 
-Actividades:
