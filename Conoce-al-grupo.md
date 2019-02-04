@@ -1,4 +1,4 @@
-El grupo a cargo de este proyecto, JaveCultura, esta conformado por estudiantes de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. En este wiki, encontrará entradas para cada uno de los miembros.
+![]El grupo a cargo de este proyecto, JaveCultura, esta conformado por estudiantes de pregrado de Ingeniería de Sistemas de la Pontificia Universidad Javeriana. En este wiki, encontrará entradas para cada uno de los miembros.
 
 >**INTEGRANTES**
 
@@ -61,7 +61,9 @@ Estudiante de Ing de Sistemas de 8 Semestre
 
 **JONATHAN MOLINA**
 
-Estudiante de Ingeniería de Sistemas de la Pontificia Universidad Javeriana.
+![jonathanMolinaC](https://github.com/jonathanMolinaC.png)
+
+Estudiante de Ingeniería de Sistemas de séptimo semestre de la Pontificia Universidad Javeriana, tengo 20 años y soy de la ciudad de Bogotá, trato de aportar mis conocimientos al grupo y así mejorar los resultados en cada proyecto.
 
 **Rol:** Pendiente
 
